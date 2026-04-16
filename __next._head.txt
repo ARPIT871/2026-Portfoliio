@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[23215,["/2026-Portfoliio/_next/static/chunks/0n3fr9p3.arft.js"],"ViewportBoundary"]
+3:I[23215,["/2026-Portfoliio/_next/static/chunks/0n3fr9p3.arft.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[52991,["/2026-Portfoliio/_next/static/chunks/0n3fr9p3.arft.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Arpit Rajput | Software Architect & Full Stack Engineer"}],["$","meta","1",{"name":"description","content":"Software Architect who designs scalable systems, builds production infrastructure, and writes the code. Based in Bhopal, India."}],["$","meta","2",{"name":"keywords","content":"Software Architect,System Design,Full Stack Engineer,Scalable Systems,MERN Stack,Cloud Architecture,AI Integration"}],["$","link","3",{"rel":"icon","href":"/2026-Portfoliio/icon.svg?icon.05pzhpa28sxnp.svg","sizes":"any","type":"image/svg+xml"}],["$","$L5","4",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"mRfP-YdYUvt8KUkmT2OrY"}
